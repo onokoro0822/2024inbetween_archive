@@ -1,0 +1,13 @@
+.news-text{
+  margin-bottom: 30px;
+  padding:0 20px;
+}
+.big{
+  text-decoration: underline;
+}
+a:visited {
+  color: white;
+}
+a{
+  color:white;
+}
